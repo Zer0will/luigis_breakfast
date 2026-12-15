@@ -50,7 +50,7 @@ export default function Home() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   href="/menu"
-                  className="inline-flex items-center gap-2 bg-brick text-cream px-6 py-3.5 rounded-full text-[15px] font-semibold hover:bg-tomato transition-colors shadow-sm"
+                  className="inline-flex items-center gap-2 bg-peach text-ink px-6 py-3.5 rounded-full text-[15px] font-semibold hover:bg-cream transition-colors shadow-sm"
                 >
                   <Utensils className="w-4 h-4" />
                   See the menu
