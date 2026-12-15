@@ -8,7 +8,7 @@ import { brand, getDirectionsUrl } from "@/data/brand";
 export default function SiteFooter() {
   return (
     <>
-      <footer className="mt-20 sm:mt-28 bg-ink text-cream/90 relative overflow-hidden">
+      <footer className="mt-20 sm:mt-28 bg-ink text-white relative overflow-hidden">
         <div className="sunrise-strip absolute top-0 left-0 right-0" />
         <div className="container py-14 sm:py-20">
           <div className="grid gap-10 sm:gap-14 md:grid-cols-12">
@@ -16,7 +16,7 @@ export default function SiteFooter() {
               <div className="flex items-center gap-3 mb-4">
                 <Logo size={56} />
                 <div>
-                  <div className="font-display text-2xl text-cream">
+                  <div className="font-display text-2xl text-white">
                     Luigi's
                   </div>
                   <div className="font-display italic text-[13px] text-peach -mt-1">
@@ -27,7 +27,7 @@ export default function SiteFooter() {
               <p className="font-hand text-2xl text-peach leading-tight max-w-sm">
                 Good food. Good coffee. A whole lot of butter.
               </p>
-              <p className="mt-4 text-[15px] text-cream/70 max-w-md leading-relaxed">
+              <p className="mt-4 text-[15px] text-white max-w-md leading-relaxed">
                 A family-run breakfast & lunch spot tucked into the Redmond
                 Ridge plaza. Stop in for Swedish pancakes, eggs benedict, a
                 breakfast burrito, or steak and eggs. Save room for a cinnamon roll.
@@ -81,15 +81,15 @@ export default function SiteFooter() {
                     key={d.day}
                     className="flex justify-between gap-3 max-w-xs"
                   >
-                    <span className="text-cream/70">{d.day}</span>
-                    <span className="text-cream">{d.hours}</span>
+                    <span className="text-white">{d.day}</span>
+                    <span className="text-white">{d.hours}</span>
                   </li>
                 ))}
               </ul>
             </div>
           </div>
 
-          <div className="mt-12 pt-6 border-t border-cream/15 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-[13px] text-cream/55">
+          <div className="mt-12 pt-6 border-t border-cream/15 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-[13px] text-white">
             <div>
               © {new Date().getFullYear()} Luigi's American Breakfast. Made with
               butter in Redmond, WA.
@@ -120,7 +120,7 @@ export default function SiteFooter() {
         <div className="flex gap-2 bg-ink/95 backdrop-blur-md shadow-2xl rounded-full p-1.5">
           <a
             href={brand.phoneHref}
-            className="flex-1 flex items-center justify-center gap-2 bg-brick text-cream py-3 rounded-full font-semibold text-[15px]"
+            className="flex-1 flex items-center justify-center gap-2 bg-peach text-ink py-3 rounded-full font-semibold text-[15px]"
           >
             <Phone className="w-4 h-4" />
             Call

@@ -78,7 +78,7 @@ export default function SiteHeader() {
         <div className="flex items-center gap-2">
           <a
             href={brand.phoneHref}
-            className="hidden sm:inline-flex items-center gap-2 bg-brick text-cream px-4 py-2.5 rounded-full text-[14px] font-semibold hover:bg-tomato transition-colors shadow-sm"
+            className="hidden sm:inline-flex items-center gap-2 bg-peach text-ink px-4 py-2.5 rounded-full text-[14px] font-semibold hover:bg-cream transition-colors shadow-sm"
           >
             <Phone className="w-4 h-4" />
             Call
@@ -119,7 +119,7 @@ export default function SiteHeader() {
             })}
             <a
               href={brand.phoneHref}
-              className="mt-2 inline-flex items-center justify-center gap-2 bg-brick text-cream px-4 py-3 rounded-full text-[15px] font-semibold"
+              className="mt-2 inline-flex items-center justify-center gap-2 bg-peach text-ink px-4 py-3 rounded-full text-[15px] font-semibold"
             >
               <Phone className="w-4 h-4" />
               Call {brand.phone}
